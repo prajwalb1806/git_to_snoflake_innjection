@@ -1,0 +1,27 @@
+CUSTID,FIRST_NAME,LAST_NAME,PHONE,EMAIL,ACTIVE_FLAG,RATING,PROFIT_CNT,SOURCE_SYSTEM,SOURCE_CREATED_DATE
+c10001,ARJUN,sharma,919812345,ARJUN.SHARMA@GMAIL.COM,1,5,PC-BLR-101,CRM,2020-06-15 10:23:45
+C10002,Priya,Nair,+91-98123-45678,priya.nair@gmail,Y,4,CC-MUM-204,Netcracker,2021-01-20 14:05:12
+C10003,rohit,VERMA,09812345678ABCD,NULL,Active,3,pc_noida_305,CRM,2021-08-10 09:11:30
+C10004,Sneha,Iyer,9812345678,sneha.iyer@yahoo.com,N,5,PC-CHN-102,Netcracker,2022-03-05 18:45:00
+C10001,ARJUN,sharma,919812345678,arjun.sharma@@gmail.com,1,5,PC-BLR-101,CRM,2020-06-15 10:23:45
+C10005,Vikram,Reddy,+91 98765 43210,vikram.reddy@hotmail.com,Y,4,PC-HYD-103,CRM,2023-05-12 11:20:00
+C10006,Ananya,Gupta,987654321,ananya.gupta@,1,2,PC-DEL-201,Netcracker,2023-07-18 09:45:22
+C10007,Manish,Kumar,09876543210,manish.kumar@gmail.com,Yes,5,PC-BLR-101,CRM,2022-11-02 16:30:10
+C10008,Divya,Patel,+91-91234-56789,divya.patel@yahoo.in,N,3,CC-AHD-301,Netcracker,2024-01-15 08:15:45
+C10009,Karan,Singh,9123456789,karan.singh,Y,4,PC-PUN-105,CRM,2024-02-20 13:55:00
+C10010,Meera,Joshi,09876543210,meera.joshi@gmail.com,1,5,PC-MUM-204,Netcracker,2021-09-09 10:10:10
+C10011,Amit,Shah,98765 43210,amit.shah@gmail.com,Active,6,PC-AHD-301,CRM,2023-03-25 12:00:00
+C10012,Neha,Kulkarni,+91 9988776655,neha.kulkarni@outlook.com,Y,4,PC-PUN-105,Netcracker,2024-05-30 15:40:20
+C10013,Rahul,Mehta,9998887776,rahul.mehta@gmail.com,N,2,PC-DEL-201,CRM,2020-12-01 09:00:00
+C10014,Pooja,Desai,919988776655,pooja.desai@@yahoo.com,1,5,PC-AHD-301,Netcracker,2022-06-14 17:25:35
+C10015,Sanjay,Verma,9876543210,NULL,Y,3,pc_del_201,CRM,2023-10-11 11:11:11
+C10016,Kavita,Rao,+91-90000-11111,kavita.rao@gmail.com,Y,4,PC-BLR-101,Netcracker,2024-03-08 14:14:14
+C10017,Arvind,Nair,9000011111,arvind.nair,Active,1,PC-CHN-102,CRM,2021-04-04 04:04:04
+C10018,Shreya,Iyer,919999988888,shreya.iyer@gmail.com,N,5,PC-CHN-102,Netcracker,2024-07-07 07:07:07
+C10019,Nikhil,Bose,8887776665,nikhil.bose@gmail.com,Y,Four,PC-KOL-401,CRM,2023-08-19 19:19:19
+C10020,Ritu,Sharma,7776665554,ritu.sharma@yahoo.com,1,4,PC-DEL-201,Netcracker,2022-09-21 21:21:21
+C10021,Deepak,Yadav,+91 9812345678,deepak.yadav@gmail.com,Y,3,PC-NOI-305,CRM,2024-09-01 10:00:00
+C10022,Anita,Menon,981234567,anita.menon@gmail.com,N,5,PC-KOC-501,Netcracker,2021-02-14 12:30:00
+C10023,Vivek,Chopra,09812345678,vivek.chopra@gmail,Y,2,PC-DEL-201,CRM,2023-12-25 00:00:00
+C10024,Lakshmi,Pillai,+91-98765-43210,lakshmi.pillai@outlook.com,Active,5,PC-CHN-102,Netcracker,2024-10-10 10:10:10
+C10025,Rajesh,Khanna,9876543210,rajesh.khanna@gmail.com,Y,4,PC-MUM-204,CRM,2020-08-08 08:08:08

@@ -1,0 +1,11 @@
+customer_id,customer_name,city,phone_no,status
+1,Prajwal Kumar,Mysore,9845012345,ACTIVE
+2,Anita Rao,Bangalore,9886054321,ACTIVE
+3,Ravi Shetty,Mangalore,9741012345,ACTIVE
+4,Meena Iyer,Chennai,9444012345,ACTIVE
+5,Arjun Reddy,Hyderabad,9989011223,ACTIVE
+6,Sneha Patil,Pune,9822012345,ACTIVE
+7,Karan Mehta,Mumbai,9967012345,INACTIVE
+8,Divya Nair,Kochi,9446012345,ACTIVE
+9,Suresh Gowda,Mysore,9880012345,ACTIVE
+10,Pooja Singh,Delhi,9811012345,ACTIVE
